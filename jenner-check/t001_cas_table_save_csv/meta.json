@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cas_table_save_csv",
+  "source_file": "save_csv.sas",
+  "source_blob_sha": "38b562c1b7de42a9620adb12f438d8a0e8c42288",
+  "source_commit": "c5bc1fea74c3d71dd6b1d9137d579ec4dcf0d7aa",
+  "notes": "CAS session, caslib assign and PROC CAS table.save to CSV kept as written; a 5-row sample table is loaded into the PUBLIC caslib as CLAIMS_DETAILS, and the trailing 'cas casauto terminate;' line is not included."
+}
